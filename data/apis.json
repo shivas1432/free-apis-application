@@ -411,6 +411,18 @@
     "tags": ["banking", "fintech", "account-data", "payments"]
   },
   {
+    "id": "tronixrent",
+    "name": "TronixRent",
+    "description": "Read estimated TRX burn and provider-specific Energy and Bandwidth rental quotes for USDT transfers on TRON",
+    "category": "Finance & Crypto",
+    "useCases": ["Wallet fee previews", "TRC-20 transfer cost comparisons"],
+    "url": "https://tronix.rent/v1/dashboard",
+    "documentation": "https://tronix.rent/tron-energy-api",
+    "authentication": "none",
+    "rateLimit": "Not specified",
+    "tags": ["tron", "usdt", "trc20", "transaction-fees"]
+  },
+  {
     "id": "35",
     "name": "GitHub API",
     "description": "Access to GitHub repositories, users, issues, and more",
